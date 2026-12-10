@@ -1,0 +1,67 @@
+{
+  "schema": "renyinjiang-usability-v1",
+  "version": "v2",
+  "exportedAt": "2026-12-10T03:48:42.300Z",
+  "completed": false,
+  "missing": "请勾选知情同意",
+  "participant": "P4",
+  "consent": false,
+  "startedAt": "2026-12-10T03:46:01.241Z",
+  "updatedAt": "2026-12-10T03:48:36.966Z",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "任务 1 · 概念澄清 + 查出处",
+      "result": "",
+      "minutes": null,
+      "notes": ""
+    },
+    {
+      "id": "T2",
+      "title": "任务 2 · 错误前提纠正",
+      "result": "",
+      "minutes": null,
+      "notes": ""
+    },
+    {
+      "id": "T3",
+      "title": "任务 3 · 跨周综合 + 报警设计",
+      "result": "",
+      "minutes": null,
+      "notes": ""
+    }
+  ],
+  "sus": {
+    "responses": [
+      5,
+      1,
+      5,
+      1,
+      5,
+      1,
+      5,
+      1,
+      4,
+      1
+    ],
+    "score": 97.5
+  },
+  "trust": {
+    "responses": {
+      "answer": 4,
+      "source": 5,
+      "use": 5
+    },
+    "mean": 4.7
+  },
+  "open": {
+    "unclear": "如果引用的网页跟我的问题是高度相关的，我想我会更加相信他",
+    "sourceCheck": "无变化",
+    "wouldUse": "会，挺好用的，功能也很齐全",
+    "doubt": "暂无，没有明显错误"
+  },
+  "sources": {
+    "sus": "Brooke (1996) SUS; Lewis (2018) IJHCI 34(7):577-590",
+    "trust": "Jian, Bisantz & Drury (2000) IJCE 4(1):53-71"
+  }
+}

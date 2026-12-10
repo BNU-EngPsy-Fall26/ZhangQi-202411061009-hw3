@@ -1,0 +1,412 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人因酱 · 工程心理学学习智能体</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=1">
+<link rel="shortcut icon" href="assets/favicon.svg?v=1">
+<link rel="stylesheet" href="src/styles.css?v=20261210z24">
+</head>
+<body class="welcome-mode">
+<div id="welcomePage" class="welcome-page">
+  <svg class="welcome-bg" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <rect width="1440" height="900" fill="#FAF5F1"/>
+    <path d="M0 0h540c-80 62-132 32-212 96C238 172 108 170 0 262z" fill="#E4EBF2"/>
+    <path d="M0 0h372c-64 42-108 20-160 72C150 130 62 132 0 194z" fill="#F0F5F8"/>
+    <path d="M1440 0v286c-104-20-180-104-306-84-112 18-154 96-230 100V0z" fill="#E7F0F6" opacity=".7"/>
+    <circle cx="1308" cy="158" r="72" fill="#D7E6F1" opacity=".5"/>
+    <path d="M0 900V468c102-18 182 52 282 32 110-22 150 60 260 90 78 22 138 50 138 50v260z" fill="#C6DAE9" opacity=".9"/>
+    <path d="M0 900V566c86-14 148 36 236 22 94-15 142 46 208 70 52 20 86 42 86 42v200z" fill="#E4EFF6" opacity=".9"/>
+    <path d="M1440 900V520c-100-18-190 42-290 26-104-16-164 40-244 66-62 20-94 48-94 48v240z" fill="#F3E4D3"/>
+    <path d="M1440 900V596c-78-18-140 26-222 12-86-14-136 34-200 56-50 18-82 42-82 42v194z" fill="#E8F1F5" opacity=".9"/>
+    <g fill="#C7DCE8" opacity=".55">
+      <circle cx="76" cy="342" r="10"/><circle cx="118" cy="378" r="5"/>
+      <circle cx="1322" cy="676" r="9"/><circle cx="1278" cy="718" r="4"/>
+    </g>
+  </svg>
+
+  <div class="welcome-stage" id="welcomeStage">
+    <div class="w-brand">
+      <img class="w-logo" src="assets/w-logo.png?v=20261209z19" alt="">
+      <div class="w-brand-text"><b>人因酱</b><span>用心理学，理解人与世界</span></div>
+    </div>
+
+    <div class="w-claim">HUMAN FACTORS<br>FOR A BETTER TOMORROW</div>
+
+    <div class="w-hero">
+      <img class="w-ring" src="assets/w-mascot.png?v=20261209z19" alt="人因酱">
+      <img class="w-sun" src="assets/w-sun.png?v=20261209z19" alt="">
+    </div>
+
+    <img class="w-title" src="assets/w-title.png?v=20261209z19" alt="人因酱">
+    <div class="w-tagline"><span class="w-line"></span><b>你的工程心理学学习伙伴</b><span class="w-line"></span></div>
+    <p class="w-sub">探索人的心理 · 设计更好的体验 · 一起成为更懂人的工程师</p>
+
+    <div class="w-side left">更懂人，<br>也更懂你自己
+      <svg class="w-underline" viewBox="0 0 140 12" aria-hidden="true"><path d="M3 7c26 5 60-4 88-2 18 1 33 4 46 2" fill="none" stroke="#F69723" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </div>
+    <div class="w-side right">让心理学<br>成为你的思维工具
+      <svg class="w-underline" viewBox="0 0 160 12" aria-hidden="true"><path d="M3 7c32 5 70-5 104-3 18 1 34 4 50 1" fill="none" stroke="#F69723" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </div>
+
+    <div class="w-cards">
+      <article class="w-card">
+        <img class="w-icon" src="assets/w-icon1.png?v=20261209z19" alt="">
+        <div class="w-copy"><h3>课程问答</h3><p>不只给答案<br>更讲思考方式</p></div>
+        <img class="w-art books" src="assets/w-art1.png?v=20261209z19" alt="">
+      </article>
+
+      <article class="w-card">
+        <img class="w-icon" src="assets/w-icon2.png?v=20261209z19" alt="">
+        <div class="w-copy"><h3>知识卡</h3><p>把复杂知识<br>做成可复习卡片</p></div>
+        <img class="w-art cards" src="assets/w-art2.png?v=20261209z19" alt="">
+      </article>
+
+      <article class="w-card">
+        <img class="w-icon" src="assets/w-icon3.png?v=20261209z19" alt="">
+        <div class="w-copy"><h3>出处可查</h3><p>每个结论<br>都能查到出处</p></div>
+        <img class="w-art book" src="assets/w-art3.png?v=20261209z19" alt="">
+      </article>
+    </div>
+
+    <div class="w-start-wrap">
+      <svg class="w-spark l" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z" fill="#F69723"/></svg>
+      <button id="startLearning" class="w-start">开始学习 <svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <svg class="w-spark r" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z" fill="#F69723"/></svg>
+    </div>
+
+    <p class="w-privacy">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8.5 12 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      隐私提示：我们重视你的数据与隐私，不会将你的学习信息用于任何商业用途。
+    </p>
+    <div class="w-en">LEARN · GROW · UNDERSTAND PEOPLE<br>A KINDER WORLD</div>
+
+    <svg class="w-doodle d1" viewBox="0 0 120 100" aria-hidden="true"><path d="M2 96C22 80 26 50 52 30c14-11 34-16 58-18" fill="none" stroke="#A9BECB" stroke-width="1.4"/><g fill="#C5D8E2"><path d="M43 40c-9-2-15-8-17-17 9 3 15 8 17 17z"/><path d="M57 28c-6-7-7-15-4-23 6 6 8 14 4 23z"/><path d="M73 20c1-9 6-16 14-20 0 9-5 16-14 20z"/></g></svg>
+    <svg class="w-doodle d2" viewBox="0 0 110 90" aria-hidden="true"><path d="M108 4C94 26 84 44 62 56 44 66 24 72 4 74" fill="none" stroke="#D8C4AC" stroke-width="1.4"/><g fill="#E8D8C3"><path d="M63 54c10-1 18 3 23 11-10 1-18-3-23-11z"/><path d="M50 62c9 3 14 9 16 18-9-4-14-10-16-18z"/></g></svg>
+  </div>
+</div>
+<header class="topbar">
+  <div class="brand">
+    <svg class="cap" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M32 10 6 22l26 12 26-12z" fill="#fff"/>
+      <path d="M14 28v11c0 6 8 10 18 10s18-4 18-10V28l-18 8z" fill="#fff"/>
+      <path d="M54 24v18" stroke="#F69723" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="54" cy="44" r="4" fill="#F69723"/>
+    </svg>
+    <div class="brand-text"><b>人因酱</b><span>工程心理学学习智能体</span></div>
+    <span class="brand-divider"></span>
+    <span class="stars">★ ★ ★</span>
+  </div>
+  <div class="top-title">人因酱 · 工程心理学学习智能体</div>
+  <div class="top-actions">
+    <button class="icon-btn" id="topSearch" title="搜索知识卡" aria-label="搜索">
+      <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn bell" id="topBell" title="通知" aria-label="通知">
+      <svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 1 0-12 0c0 7-2 7-2 8h16c0-1-2-1-2-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <i class="red-dot"></i>
+    </button>
+    <img class="top-avatar" src="assets/user.png?v=20261209z19" alt="">
+    <span class="hello">你好，学习者</span>
+    <span class="chev">⌄</span>
+  </div>
+</header>
+
+<div class="statusbar">
+  <span class="st-item active" id="stThinking"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>思考中...</span></span>
+  <span class="st-item active" id="stSearching"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>正在检索相关知识，请稍候</span></span>
+  <span class="st-item green"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 12 2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>内容来源已标注</span></span>
+  <span class="st-item"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>隐私保护中，对话仅用于学习场景</span></span>
+  <button class="st-stop" id="stopBtn"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>停止回答</button>
+</div>
+
+<main class="layout">
+  <aside class="panel left-panel">
+    <div class="panel-head">
+      <div class="panel-title">知识卡库 <span class="pill">W0-W10</span></div>
+      <button class="icon-btn gear" id="settingsBtn" title="设置" aria-label="设置">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19 13.5v-3l-2-.5-.8-1.9 1-1.8-2.1-2.1-1.8 1-1.9-.8-.5-2h-3l-.5 2-1.9.8-1.8-1-2.1 2.1 1 1.8-.8 1.9-2 .5v3l2 .5.8 1.9-1 1.8 2.1 2.1 1.8-1 1.9.8.5 2h3l.5-2 1.9-.8 1.8 1 2.1-2.1-1-1.8.8-1.9z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </button>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="cardSearch" placeholder="搜索知识卡片..." autocomplete="off">
+    </label>
+    <div id="weekList" class="week-list"></div>
+    <div class="tip">
+      <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.5.4.9 1 .9 1.6h5.2c0-.6.4-1.2.9-1.6A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <div><b>学习提示：</b><p>点周卡进入该周对话；卡内可新建对话或查看历史。</p></div>
+    </div>
+  </aside>
+
+  <section class="panel center-panel">
+    <div class="chat-head">
+      <div class="chat-head-left">
+        <button id="convMenuBtn" class="chat-tab" type="button">历史对话 <span class="chev">⌄</span></button>
+        <button id="newConvBtn" class="chat-tab new" type="button" title="在当前选项卡新建对话">＋ 新对话</button>
+        <div id="convMenu" class="menu hidden"></div>
+      </div>
+      <div class="chat-head-right">
+        <button id="weekMenuBtn" class="select-pill">工程心理学 <span class="chev">⌄</span></button>
+        <span class="v-divider"></span>
+        <button id="sortBtn" class="sort">最新 <span class="chev">⌄</span></button>
+        <div id="weekMenu" class="menu hidden"></div>
+      </div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="all">全部</button>
+      <button class="tab blue" data-tab="knowledge">知识问答</button>
+      <button class="tab peach" data-tab="advice">学习建议</button>
+    </div>
+    <div id="messages" class="messages" aria-live="polite"></div>
+    <button id="scrollBottom" class="scroll-bottom" type="button" hidden>↓ 最新</button>
+    <div class="composer">
+      <div id="attachBar" class="attach-bar" hidden></div>
+      <div class="input-wrap">
+        <input id="input" placeholder="输入你的问题，比如「注意的影响因素有哪些？」" autocomplete="off">
+        <button id="attachBtn" class="attach" title="上传学习资料（txt / md / csv / json / pdf）" aria-label="上传学习资料">
+          <svg viewBox="0 0 24 24"><path d="M20 11.5 11.5 20a5 5 0 0 1-7-7l8-8a3.5 3.5 0 0 1 5 5l-8 8a2 2 0 0 1-3-3l7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="toolsToggle" class="tool-toggle active" title="允许检索课件、联网资料和使用计算器">
+          <svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3v2a3 3 0 0 0-2 2.8v1.4A3 3 0 0 0 6 16v2a3 3 0 0 0 3 3M15 4a3 3 0 0 1 3 3v2a3 3 0 0 1 2 2.8v1.4A3 3 0 0 1 18 16v2a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M9 9h6M9 15h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          检索与工具
+        </button>
+        <button id="send" class="send-btn" title="发送" aria-label="发送">
+          <svg viewBox="0 0 24 24"><path d="m4 12 16-8-6 16-2.5-6.5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div id="examples" class="examples"></div>
+    </div>
+    <input type="file" id="fileInput" accept=".txt,.md,.markdown,.csv,.json,.html,.htm,.log,.tex,.pdf" multiple hidden>
+  </section>
+
+  <aside class="panel right-panel">
+    <div class="panel-head">
+      <div class="panel-title">学习笔记</div>
+      <div class="head-actions">
+        <button id="skillBtn" class="edit-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          技能库
+        </button>
+        <button id="editNotesBtn" class="edit-btn">
+          <svg viewBox="0 0 24 24"><path d="m4 20 4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13.5 7.5l3 3" stroke="currentColor" stroke-width="1.6"/></svg>
+          编辑
+        </button>
+      </div>
+    </div>
+    <div id="noteChapters" class="note-chapters"></div>
+    <button id="addChapterBtn" class="add-chapter">＋ 添加笔记或章节</button>
+  </aside>
+</main>
+
+<footer class="footer">
+  <span>© 2024 人因酱 · 工程心理学学习智能体</span>
+  <nav>
+    <a href="#" data-foot="learn">让学习更科学</a>
+    <a href="#" data-foot="work">让工作更人性化</a>
+    <a href="#" data-foot="feedback" title="反馈建议与可用性测试">反馈与测试 <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a href="#" data-foot="guide">使用指南 <svg viewBox="0 0 24 24"><path d="M12 3v11M8 10l4 4 4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a href="#" data-foot="about">关于我们 <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 20a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+  </nav>
+</footer>
+
+<!-- 可用性测试台：页脚「反馈与测试」进入 -->
+<div id="usPage" class="us-page" hidden role="dialog" aria-modal="true" aria-labelledby="usTitle">
+  <div class="us-shell">
+    <header class="us-head">
+      <div>
+        <h2 id="usTitle">可用性测试</h2>
+        <p>5 名参与者 · 每人 3 个任务 · SUS + 信任评分 · 数据只保存在本机</p>
+      </div>
+      <div class="us-head-actions">
+        <button id="usMin" type="button">最小化</button>
+        <button id="usClose" type="button" aria-label="关闭测试台">×</button>
+      </div>
+    </header>
+    <div class="us-body" id="usBody">
+      <section class="us-card">
+        <h3>1. 知情同意</h3>
+        <p>这是一次课程项目的可用性测试，约 20–25 分钟。你只需要按提示使用这个学习网页，并记录你看到的、想到的。全程匿名，只记录操作与评价，不记录姓名、学号、手机号；你可以随时退出。每位参与者开始前请先点底部的「结束并清空」，再填写自己的编号。</p>
+        <label class="us-row"><span>参与者编号</span><input id="usPid" data-us-field="pid" placeholder="例如 P1" maxlength="12" autocomplete="off"></label>
+        <label class="us-check"><input type="checkbox" id="usConsent" data-us-field="consent"> 我已了解并同意参与本次匿名测试。</label>
+      </section>
+
+      <section class="us-card">
+        <h3>2. 三个任务</h3>
+        <p class="us-hint">先在左侧进入对应周对话完成任务，再回来记录结果。没有计时器就用手机计时；卡住时也如实记录，不要事后补成成功。</p>
+        <div id="usTasks"></div>
+      </section>
+
+      <section class="us-card">
+        <h3>3. SUS 量表</h3>
+        <p class="us-hint">1 = 非常不同意，5 = 非常同意。量表来源：Brooke (1996)；使用与信效度综述：Lewis (2018)。</p>
+        <div id="usSus"></div>
+      </section>
+
+      <section class="us-card">
+        <h3>4. 信任评分</h3>
+        <p class="us-hint">1 = 完全不信任，7 = 完全信任。题目参考 Jian, Bisantz &amp; Drury (2000) 的自动化信任量表框架。</p>
+        <div id="usTrust"></div>
+      </section>
+
+      <section class="us-card">
+        <h3>5. 开放式问题</h3>
+        <div id="usOpen"></div>
+      </section>
+
+      <section class="us-card">
+        <h3>6. 保存与导出</h3>
+        <p class="us-hint">导出前请确认编号、知情同意、3 个任务结果、SUS 10 题与信任 3 题都已填写。导出文件只包含你填写的内容，不会上传到服务器。</p>
+        <div class="us-actions">
+          <button id="usSave" type="button">保存草稿</button>
+          <button id="usJson" type="button" class="primary">导出 JSON</button>
+          <button id="usCsv" type="button">导出 CSV</button>
+          <button id="usReset" type="button" class="ghost">结束并清空（换下一位）</button>
+        </div>
+        <p id="usStatus" class="us-status"></p>
+      </section>
+    </div>
+  </div>
+</div>
+<button id="usPill" class="us-pill" type="button" hidden>继续可用性测试</button>
+
+<!-- 学习笔记：Word + 思维导图 -->
+<div id="notesPage" class="notes-page" hidden>
+  <div class="notes-top">
+    <button id="notesBack" class="back">← 返回</button>
+    <div class="notes-title"><h2 id="notesTitle">学习笔记</h2><span id="notesSub"></span></div>
+    <div class="notes-actions">
+      <label class="mastered"><input type="checkbox" id="mastered"> 已掌握</label>
+      <button id="notesCourseware" class="btn-ghost">查看课件</button>
+      <span id="notesSaved" class="saved">已保存</span>
+      <button id="notesClose" class="icon-btn close-notes" aria-label="关闭">×</button>
+    </div>
+  </div>
+  <div class="notes-toolbar">
+    <div class="fmt-group">
+      <button data-cmd="bold" title="加粗"><b>B</b></button>
+      <button data-cmd="italic" title="斜体"><i>I</i></button>
+      <button data-cmd="underline" title="下划线"><u>U</u></button>
+      <button data-cmd="h2" title="标题">H2</button>
+      <button data-cmd="ul" title="无序列表">• 列表</button>
+      <button data-cmd="ol" title="有序列表">1. 列表</button>
+      <button data-cmd="clear" title="清除格式">清除</button>
+    </div>
+    <div class="notes-mode">
+      <button data-mode="split" class="active">文档 + 导图</button>
+      <button data-mode="doc">文档</button>
+      <button data-mode="mind">思维导图</button>
+    </div>
+  </div>
+  <div id="notesBody" class="notes-body split">
+    <section class="doc-pane">
+      <div id="docEditor" class="doc-editor" contenteditable="true" spellcheck="false"></div>
+    </section>
+    <section class="mind-pane">
+      <div class="mind-toolbar">
+        <button id="mindAddChild">＋ 子主题</button>
+        <button id="mindAddSibling">＋ 同级</button>
+        <button id="mindDelete">删除</button>
+        <button id="mindLayout">整理布局</button>
+        <span class="spacer"></span>
+        <input id="mindPrompt" placeholder="让 人因酱 生成导图，可补充主题…">
+        <button id="mindGenerate" class="primary">生成导图</button>
+      </div>
+      <div id="mindCanvas" class="mind-canvas">
+        <svg id="mindEdges"></svg>
+        <div id="mindNodes"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div id="skillModal" class="skill-modal" hidden>
+  <div class="skill-mask" data-close="1"></div>
+  <section class="skill-panel" role="dialog" aria-modal="true" aria-labelledby="skillTitle">
+    <div class="skill-head">
+      <div><h2 id="skillTitle">技能库</h2><span>把常用指令存成技能，一键调用</span></div>
+      <button class="icon-btn" data-close="1" aria-label="关闭">×</button>
+    </div>
+    <div id="skillList" class="skill-list"></div>
+    <div class="skill-add">
+      <div class="skill-add-title">新增 Skill</div>
+      <input id="skillName" maxlength="20" placeholder="技能名称，例如：概念对比表">
+      <input id="skillDesc" maxlength="40" placeholder="一句话说明这个技能做什么">
+      <textarea id="skillPrompt" rows="3" placeholder="技能指令：例如「用表格对比 SEV 与 SRK 的适用条件，并各举一个例子」"></textarea>
+      <button id="skillSave" class="primary">保存到技能库</button>
+    </div>
+  </section>
+</div>
+
+<div id="guideModal" class="skill-modal" hidden>
+  <div class="skill-mask" data-guide-close="1"></div>
+  <section class="skill-panel guide-panel" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+    <div class="skill-head">
+      <div><h2 id="guideTitle">使用指南</h2><span>界面上每个入口是做什么的</span></div>
+      <button class="icon-btn" data-guide-close="1" aria-label="关闭">×</button>
+    </div>
+    <div class="guide-body">
+      <div class="guide-item"><b>左侧知识卡库 W0–W10</b><p>W0 是通用对话，会加载全部周次的知识卡，适合跨周综合问题；W1–W10 是每周一张卡。点卡片进入该周对话；卡片内「深挖」自动调用该章技能，「＋新对话」在该周新建对话，「历史」只看该周记录。</p></div>
+      <div class="guide-item"><b>顶部工具栏</b><p>「历史对话」列出当前周次的全部对话，可切换、删除；「＋新对话」在当前周新建；周次下拉可直接跳到其他周；「最新 / 最早」切换历史排序。</p></div>
+      <div class="guide-item"><b>对话输入区</b><p>Enter 发送，Shift+Enter 换行。输入框左侧的回形针可以上传自己的学习资料（txt / md / csv / json / html / pdf）；上传后会按你的问题检索相关片段，再据此回答，并在底部标出「资料」出处。右下「检索与工具」控制课件检索、联网资料和 SDT 计算器；回答过程中可以点「停止」中断，失败的回答不会写入记忆。</p></div>
+      <div class="guide-item"><b>出处核对</b><p>每条回答底部有「答案出处 · 点开核对」chip，例如 W3 p121。点开后会打开课件抽屉，并自动滚到引用页；网络资料显示为可点击链接。</p></div>
+      <div class="guide-item"><b>右侧笔记与思维导图</b><p>点右侧章节打开全屏笔记：左边是富文本编辑（标题、加粗、列表），右边是可编辑思维导图（子主题、同级、删除、整理布局）。「生成导图」会按本章知识卡生成 30–50 个节点，内容按章节保存在本机。</p></div>
+      <div class="guide-item"><b>技能库</b><p>顶部「技能库」内置章节思维导图和 W1–W10 每章深挖技能；也可以新增自己的 skill，保存名称、说明和指令，调用时直接作为提问发给「人因酱」。</p></div>
+      <div class="guide-item"><b>反馈与测试</b><p>页脚「反馈与测试」打开站内可用性测试台，包含知情同意、3 个任务、SUS、信任评分和开放题；填完可导出 JSON / CSV，数据只保存在本机，不上传服务器。</p></div>
+      <div class="guide-item"><b>隐私与本地数据</b><p>不收集姓名、学号等个人信息。对话、笔记、技能、上传资料和测试草稿只写入浏览器 localStorage；上传的文件不会原样上传服务器，提问时只把与问题相关的片段发给模型。清除浏览器数据会一起清空，重要内容请先导出。</p></div>
+    </div>
+  </section>
+</div>
+
+<div id="materialModal" class="skill-modal" hidden>
+  <div class="skill-mask" data-material-close="1"></div>
+  <section class="skill-panel material-panel" role="dialog" aria-modal="true" aria-labelledby="materialTitle">
+    <div class="skill-head">
+      <div><h2 id="materialTitle">用户资料</h2><span>本次回答引用的资料片段</span></div>
+      <button class="icon-btn" data-material-close="1" aria-label="关闭">×</button>
+    </div>
+    <pre id="materialText" class="material-text"></pre>
+  </section>
+</div>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-mask" data-close="1"></div>
+  <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <div><h2 id="drawerTitle">课件</h2><span id="drawerSub"></span></div>
+      <div class="drawer-head-ops">
+        <a id="drawerSrc" class="drawer-src" href="#" target="_blank" rel="noopener" hidden>原课件（飞书）</a>
+        <button class="icon-btn" data-close="1" title="关闭">×</button>
+      </div>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-list-wrap">
+        <label class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="drawerSearch" placeholder="在本周课件中搜索…" autocomplete="off"></label>
+        <div id="drawerList" class="drawer-list"></div>
+      </div>
+      <div class="drawer-view"><h3 id="drawerPageTitle">选择一页</h3><p class="drawer-note">此处为课件文字提取版，用于按页码定位与检索；版式、图表与标注以原课件 PDF 为准。</p><pre id="drawerPageText"></pre></div>
+    </div>
+  </section>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="src/config.js?v=20261210z24"></script>
+<script src="src/courseware.js?v=20261210z24"></script>
+<script src="src/agent.js?v=20261210z24"></script>
+<script src="src/tools.js?v=20261210z24"></script>
+<script src="src/chat.js?v=20261210z24"></script>
+<script src="src/app.js?v=20261210z24"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

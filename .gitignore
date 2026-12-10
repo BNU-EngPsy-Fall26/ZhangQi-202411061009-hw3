@@ -1,0 +1,6 @@
+.vscode/
+.screenshots/
+.trae-html-share-packages/
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,6 +1,6 @@
 # 作业三：工程心理学学习智能体「人因酱」
 
-> 本地运行：双击 `index.html` 对话；双击 `eval.html` 打开测试台。公开链接：尚未部署（需 GitHub 账号，部署后把链接填在这里）。
+> 本地运行：双击 `index.html` 对话；双击 `eval.html` 打开测试台。公开链接：https://bnu-engpsy-fall26.github.io/ZhangQi-202411061009-hw3/
 > 项目码：7G6ZVR（公开）。下载密钥不写在这里。
 
 ## 1. 定义（DEFINE）

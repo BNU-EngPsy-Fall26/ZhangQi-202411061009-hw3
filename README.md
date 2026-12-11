@@ -133,10 +133,3 @@ engpsy-agent/
 └─ docs/
    └─ usability_test_kit.md  测试脚本与问卷
 ```
-
-## 7. 提交前检查
-
-- [x] **公开链接**：已部署 GitHub Pages，链接见文首。
-- [x] **测试记录**：`data/usability/` 已保存 5 份测试台导出的 JSON 与 CSV，5.1 已汇总。
-- [x] **原始课件 PDF**：仓库只保留 `src/courseware.js` 的页级文本索引；如老师要求附原件，单独提交课程 PDF。
-- [x] **其余材料**：README、测试集、评估 CSV、标签 CSV、测试脚本、界面截图、favicon 均已放入仓库。
